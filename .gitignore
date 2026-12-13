@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.env.*
+.cache*
+*.sqlite3
+my_spotify_data/
+Spotify Extended Streaming History/
+Spotify Account Data/
+Streaming_History*.json
+endsong_*.json
+YourLibrary.json
+recommendations.json
+*.zip
